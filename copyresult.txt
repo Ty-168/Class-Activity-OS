@@ -1,0 +1,3 @@
+This text is from result.txt
+Hello from result.txt
+Testing...

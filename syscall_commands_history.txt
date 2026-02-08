@@ -1,0 +1,25 @@
+    1  ssh gic-lim-kity@192.168.21.251
+    2  ssh gic-kity-lim@192.168.21.251
+    3  ssh gic-kity-lim@192.168.20.231
+    4  ssh gic-lim-kity@192.168.20.231
+    5  ls
+    6  cd class_activity1
+    7  ls
+    8  nano copyfilesyscall.c 
+    9  touch result.txt
+   10  echo "This text is from result.txt" > result.txt
+   11  echo "Hello from result.txt" > result.txt 
+   12  echo "Testing..." > result.txt 
+   13  gcc copyfilesyscall.c -o copyfilesyscall
+   14  nano copyfilesyscall.c 
+   15  gcc copyfilesyscall.c -o copyfilesyscall
+   16  ./copyfilesyscall 
+   17  cat copyresult.txt
+   18  cat result.txt
+   19  echo "This text is from result.txt" > result.txt
+   20  echo "Hello from result.txt" >> result.txt 
+   21  echo "Testing..." >> result.txt 
+   22  cat result.txt
+   23  ./copyfilesyscall 
+   24  cat copyresult.txt 
+   25  history | tail -n 50 > syscall_commands_history.txt
