@@ -1,0 +1,15 @@
+  156  cd class_activity
+  157  cd class_activity2
+  158  nano forkchild.c
+  159  gcc -o forkchild forkchild.c
+  160  nano forkchild.c 
+  161  gcc -o forkchild forkchild.c
+  162  ./forkchild > result_forkchild.txt
+  163  cat result_forkchild.txt 
+  164  htop
+  165  sudo apt install htop
+  166  htop
+  167  ./forkchild
+  168  htop
+  169  cat result_forkchild.txt 
+  170  history | tail -n 15 > command_used_forkchild.txt
